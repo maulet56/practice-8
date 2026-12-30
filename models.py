@@ -2,7 +2,7 @@
 
 
 class Policy:
-    """Сақтандыру полисі класы."""
+    """Сақтандыру полисі класы (holder, age, coverage)."""
 
     def __init__(self, holder: str, age: int, coverage: float):
         if not holder or not str(holder).strip():
@@ -35,3 +35,4 @@ class Policy:
 
     def __str__(self) -> str:
         return f"Полис: {self._holder}, жасы: {self._age}, сомасы: {self._coverage:,.0f} ₸"
+
