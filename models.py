@@ -2,7 +2,9 @@
     """Сақтандыру полисі класы."""
 
     def __init__(self, holder: str, age: int, coverage: float):
-        self._holder = holder
+        if not holder or not str(holder).strip():
+            raise ValueError("Сақтандырылушының аты-жөні (holder) бос болмауы керек!")
+        self._holder = holder.strip()
         self._age = age
         self._coverage = coverage
 
